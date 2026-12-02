@@ -9378,3 +9378,91 @@ media.net, 8CU47MDK1, RESELLER, 818f58666cabc936
 video.unrulymedia.com, 201313863, RESELLER, 98c21ef9a666c68b
 yandex.com, 105156937, DIRECT
 yango-ads.com, 105156937, DIRECT
+smartyads.com, 100034, RESELLER
+rubiconproject.com, 17328, RESELLER
+appnexus.com, 8178, RESELLER
+e-planning.net, ec771b05828a67fa, RESELLER
+onetag.com, 8668c16092f01e8, RESELLER, 0bfd66d529a55807
+adyoulike.com, f78b24039641337f06634ab9a3da4b48, RESELLER, 4ad745ead2958bf7
+rubiconproject.com, 20744, RESELLER
+themediagrid.com, falino, RESELLER, 35d5010d7789b49d
+indexexchange.com, 192806, RESELLER
+verve.com, 15290, RESELLER
+indexexchange.com, 191332, RESELLER
+smartadserver.com, 4140, RESELLER, 060d053dcf45cbf3
+inmobi.com, 86357825a302443d9a99c0b5dda0eafa, RESELLER
+pubmatic.com, 167188, RESELLER
+smartadserver.com, 3964, RESELLER, 060d053dcf45cbf3
+inmobi.com, edd282ac8f29464792bf2b7f3df2f9df, RESELLER
+adyoulike.com, 76375ac0f5abb5a550c87326b9063b59, RESELLER, 4ad745ead2958bf7
+pubnative.net, 1007262, RESELLER
+video.unrulymedia.com, 876890970, RESELLER, 98c21ef9a666c68b
+sovrn.com, 273644, RESELLER
+lijit.com, 571745, RESELLER, fafdf38b16bf6b2b
+adyoulike.com, a2226c27fc2a6773f6a2b365e013513a, RESELLER, 4ad745ead2958bf7
+triplelift.com, 10522, RESELLER
+conversantmedia.com, 100358, RESELLER
+media.net, 8CUI89K0D, RESELLER, 818f58666cabc936
+rubiconproject.com, 27386, RESELLER
+pubmatic.com, 156517, RESELLER
+lkqd.net, 647, RESELLER
+conversantmedia.com, 100886, RESELLER
+contextweb.com, 562499, RESELLER
+openx.com, 540543195, RESELLER
+adform.com, 2664, RESELLER
+rubiconproject.com, 15854, RESELLER, 0bfd66d529a55807
+openx.com, 540298543, RESELLER
+smartadserver.com, 3232, RESELLER, 060d053dcf45cbf3
+rhythmone.com, 4173858586, RESELLER
+video.unrulymedia.com, 2823123989, RESELLER, a670c89d4a324e47
+smartadserver.com, 4343, RESELLER, 060d053dcf45cbf3
+inmobi.com, 22e5354e453f49348325184e25464adb, RESELLER
+openx.com, 540679900, RESELLER
+smartadserver.com, 4610, RESELLER
+video.unrulymedia.com, 999195703, RESELLER, 98c21ef9a666c68b
+conversantmedia.com, 100246, RESELLER
+adcolony.com, 1efc6603710003ea, RESELLER
+media.net, 8CUF7U34W, RESELLER
+openx.com, 541177349, RESELLER
+pubmatic.com, 158060, RESELLER
+media.net, 8CU9U47UY, RESELLER, 818f58666cabc936
+video.unrulymedia.com, 1164903707, RESELLER, 98c21ef9a666c68b
+openx.com, 562174952, RESELLER
+video.unrulymedia.com, 3634565696, RESELLER, 6f752381ad5ec0e5
+smartadserver.com, 4573, RESELLER
+adform.com, 3016, RESELLER, 9f5210a2f0999e32
+appnexus.com, 13293, RESELLER
+pubmatic.com, 160145, RESELLER
+smartadserver.com, 5450, RESELLER
+loopme.com, 11424, RESELLER
+pubmatic.com, 160974, RESELLER
+smartadserver.com, 3817, RESELLER, 060d053dcf45cbf3
+pubmatic.com, 158154, RESELLER
+rubiconproject.com, 15268, RESELLER
+sharethrough.com, 23830661, RESELLER
+lkqd.net, 654, RESELLER
+media.net, 8CU132UD6, RESELLER
+openx.com, 537152826, RESELLER
+smaato.com, 1100042823, RESELLER
+rubiconproject.com, 20050, RESELLER
+video.unrulymedia.com, 565904054, RESELLER, 98c21ef9a666c68b
+contextweb.com, 562827, RESELLER
+appnexus.com, 1019, RESELLER, f5ab79cb980f11d1r
+adcolony.com, 29b7f4a14dc689eb, RESELLER
+loopme.com, 11322, RESELLER
+pokkt.com, 7606, RESELLER
+improvedigital.com, 2724, RESELLER, 2724
+pubmatic.com, 160846, RESELLER
+dauup.com, 34101, RESELLER, 4daba13e2b0dfd92
+lijit.com, 530498, RESELLER
+pubmatic.com, 162588, RESELLER
+media.net, 8CUN37DCC, RESELLER, 818f58666cabc936
+openx.com, 540838151, RESELLER
+smartadserver.com, 4456, RESELLER, 060d053dcf45cbf3
+rubiconproject.com, 15278, RESELLER
+media.net, 8CU5L226O, RESELLER, 818f58666cabc936
+lijit.com, 273644, RESELLER
+triplelift.com, 13530, RESELLER, 6c33edb13117fd86
+contextweb.com, 563521, RESELLER
+verve.com, 15503, RESELLER
+pubnative.net, 1007501, RESELLER
