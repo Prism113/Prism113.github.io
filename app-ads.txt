@@ -8162,6 +8162,7 @@ sharethrough.com, 4741, RESELLER, 060d053dcf45cbf3
 smartadserver.com, 4741, RESELLER, 060d053dcf45cbf3
 stailamedia.com, 7384926, RESELLER
 video.unrulymedia.com, 360589677, RESELLER
+cas.ai, 3d03eb1a-f067-4076-aaad-706024973c25, DIRECT
 
 
 appodeal.com, 217662, DIRECT
